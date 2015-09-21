@@ -3,3 +3,4 @@ Welcome to MDIndex, a multi-dimensional adaptive partitioned index creator for d
 * [[Installation|installation]]
 * [[Create an upfront index|createindex]]
 * [[Running your first query|runquery]]
+* [[Testing]]
