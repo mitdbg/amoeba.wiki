@@ -20,5 +20,5 @@ Zookeeper Setup
 Run All
 -------
 * Once you have setup the above 3 systems, edit `scripts/config.sh` to update path to the respective installations. 
-* Run `start-all.sh` to start all systems.
-* Run `stop-all.sh` to stop all systems.
+* Run `startSystems.sh` to start all systems.
+* Run `stopSystems.sh` to stop all systems.
