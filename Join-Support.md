@@ -25,6 +25,7 @@ Shuffle join is the baseline. We need to add the cost of re-partitioning to the 
 [Qui's thesis](https://www.dropbox.com/s/04ndtimrmw5y69c/qui%20thesis.pdf?dl=0) has some results on join performance (page 56, Fig 6.3). Depending on the settings,
 
 1) With no knowledge, we may just say lets do the normal upfront partitioning.
+
 2) If we know the join columns, we can force different nodes in the tree to choose the same median. This will create smaller number of ranges for the virtual buckets. 
 
 * **Adapt**
@@ -32,7 +33,8 @@ Shuffle join is the baseline. We need to add the cost of re-partitioning to the 
 If we see lots of queries with the same join, we want to co-partition with number of machine fanout. 
 How to progress to this point adaptively is one of the unsolved problems in this story. 
 
-== First Steps ==
+First Steps
+===========
 
 - I think the upfront story is kindoff there. We can try to implement it using the bottom-up algo. There are many details that need to be pinned down. 
 - Think on Adapt transformations. 
