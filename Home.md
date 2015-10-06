@@ -4,6 +4,8 @@ Welcome to MDIndex, a multi-dimensional adaptive partitioned index creator for d
 * [[Create an upfront index|Create-Upfront-Index]]
 * [[Running your first query|runquery]]
 * [[Testing]]
+* [[Common Issues]]
 
 Under development:
 * [[Handling Joins|Join-Support]]
+
