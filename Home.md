@@ -8,4 +8,6 @@ Welcome to MDIndex, a multi-dimensional adaptive partitioned index creator for d
 
 Under development:
 * [[Handling Joins|Join-Support]]
+* [[Choosing Predicates Better|Pred-Choice]]
+* [[From HDFS to Column Stores|Column-Store-Adaptivity]]
 
