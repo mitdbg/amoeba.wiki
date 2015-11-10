@@ -7,3 +7,6 @@ Q. Figure out how Parquet file ends up stored on HDFS. It seems like we still ne
 Presentation that described the storage format of Parquet. [link](http://www.slideshare.net/julienledem/parquet-stratany-hadoopworld2013?ref=https://parquet.apache.org/presentations/) [video-link](https://www.youtube.com/watch?v=Qfp6Uv1UrA0)
 
 We buffer a row-group of incoming records (which arrive in row format) in memory. Row group size >= 64 MB <= 1GB. Then write them out in column format. We can still apply the same techniques ?
+
+Detail:
+There are different compression techniques. Snappy seems to be the popular one (its by Google). It is more CPU efficient for slightly larger storage compared to GZIP. 
