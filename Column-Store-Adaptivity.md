@@ -10,3 +10,5 @@ We buffer a row-group of incoming records (which arrive in row format) in memory
 
 Detail:
 There are different compression techniques. Snappy seems to be the popular one (its by Google). It is more CPU efficient for slightly larger storage compared to GZIP. 
+
+How bad is snappy+parquet vs vertica ?
