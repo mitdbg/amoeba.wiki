@@ -5,7 +5,7 @@ There are fabric scripts already configured to do this with 3 simple commands. B
 
 Then,
 ```
-fab setup:<your conf entry> bulk_sample_gen create_robust_tree write_partitions
+fab setup:<your conf entry> create_table_info bulk_sample_gen create_robust_tree write_partitions
 ```
 
 Here is what of the commands in the fab does: 
