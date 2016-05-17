@@ -6,6 +6,10 @@ Welcome to MDIndex, a multi-dimensional adaptive partitioned index creator for d
 * [[Testing]]
 * [[Common Issues]]
 
+Evaluation
+* [[Upfront Pipeline]]
+* [[Adaptive Executor]]
+
 Under development:
 * [[Handling Joins|Join-Support]]
 * [[Choosing Predicates Better|Pred-Choice]]
