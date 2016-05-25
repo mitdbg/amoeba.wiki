@@ -11,4 +11,7 @@ Load the baselines
 Use the following commands to run the queries
 * Full Scan: `fab setup:local_tpch upfront_full_scan_tpch_queries`
 * Using Tree: `fab setup:local_tpch upfront_tree_tpch_queries`
+* Using KDTree: `fab setup:local_tpch table_name:tpch_kdtree upfront_tree_tpch_queries`
+* Using RangeTree: `fab setup:local_tpch table_name:tpch_range_tree upfront_tree_tpch_queries`
+* Using HybridRangeTree: `fab setup:local_tpch table_name:tpch_hybrid_range_tree upfront_tree_tpch_queries`
 * Spark: `fab setup:local_tpch upfront_spark_tpch_queries`
